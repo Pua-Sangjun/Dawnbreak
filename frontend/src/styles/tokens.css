@@ -1,0 +1,51 @@
+:root {
+  /* Color — CLAUDE.md §5 */
+  --void: #080d19;
+  --navy: #111c2d;
+  --panel: #1c2d43;
+  --cyan: #55dfff;
+  --violet: #a78bfa;
+  --gold: #ffb454;
+  --success: #42d6a4;
+  --warning: #ffb454;
+  --danger: #ff5c72;
+
+  --text: #e8eef8;
+  --text-dim: #a3b3cc;
+  --text-faint: #7c8fab;
+
+  --line: color-mix(in srgb, var(--cyan) 18%, transparent);
+  --line-strong: color-mix(in srgb, var(--cyan) 42%, transparent);
+
+  /* Type — 웹폰트 로딩이 실패하면 시스템 폰트로 대체된다 */
+  --font-ui: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+    'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  --font-head: 'Space Grotesk', 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo',
+    system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Space / shape */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --radius-sm: 4px;
+  --radius: 8px;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --header-h: 68px;
+  --bottom-nav-h: 64px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 0.15s;
+  --dur: 0.28s;
+}
+
+@media (max-width: 1199.98px) {
+  :root { --sidebar-w: 76px; }
+}
