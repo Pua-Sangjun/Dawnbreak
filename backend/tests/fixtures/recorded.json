@@ -1,0 +1,1124 @@
+{
+ "_meta": {
+  "recorded_at": "2026-11-20T10:34:34",
+  "note": "실제 API 응답을 녹화한 것(일부 필드만 유지). 손으로 만든 값이 아니다."
+ },
+ "photon_seoul": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "R",
+     "osm_id": 2297418,
+     "osm_key": "place",
+     "osm_value": "city",
+     "type": "city",
+     "name": "Seoul",
+     "country": "South Korea",
+     "countrycode": "KR",
+     "extra": {
+      "admin_level": "4"
+     },
+     "extent": [
+      126.7644328,
+      37.7014794,
+      127.1837702,
+      37.4285424
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      126.9782914,
+      37.5666791
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "R",
+     "osm_id": 11917142,
+     "osm_key": "amenity",
+     "osm_value": "university",
+     "type": "house",
+     "housenumber": "1",
+     "name": "Seoul National University Gwanak Campus",
+     "street": "Gwanak-ro",
+     "district": "Nakseongdae-dong",
+     "city": "Seoul",
+     "country": "South Korea",
+     "postcode": "08826",
+     "countrycode": "KR",
+     "extent": [
+      126.9474475,
+      37.4692598,
+      126.9612239,
+      37.4470628
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      126.9521607,
+      37.458115
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "N",
+     "osm_id": 8223941732,
+     "osm_key": "amenity",
+     "osm_value": "university",
+     "type": "house",
+     "housenumber": "1447",
+     "name": "Seoul National University Pyeongchang Campus",
+     "street": "Pyeongchang-daero",
+     "district": "Jangpyeong-ri",
+     "city": "Yongpyeong",
+     "county": "Pyeongchang",
+     "state": "Gangwon State",
+     "country": "South Korea",
+     "postcode": "25317",
+     "countrycode": "KR"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      128.4385961,
+      37.5484041
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "N",
+     "osm_id": 7368810705,
+     "osm_key": "railway",
+     "osm_value": "station",
+     "type": "house",
+     "housenumber": "378",
+     "name": "Seoul Station",
+     "street": "Cheongpa-ro",
+     "locality": "Seogye-dong",
+     "district": "Cheongpa-dong",
+     "city": "Seoul",
+     "country": "South Korea",
+     "postcode": "04301",
+     "countrycode": "KR"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      126.9698806,
+      37.5538871
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "N",
+     "osm_id": 8414031491,
+     "osm_key": "railway",
+     "osm_value": "stop",
+     "type": "house",
+     "housenumber": "지하2",
+     "name": "Seoul Station",
+     "street": "Sejong-daero",
+     "locality": "Bongnae-dong 2-ga",
+     "district": "Hoehyeon-dong",
+     "city": "Seoul",
+     "country": "South Korea",
+     "postcode": "04527",
+     "countrycode": "KR"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      126.9722165,
+      37.5548238
+     ]
+    }
+   }
+  ]
+ },
+ "photon_newyork": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "R",
+     "osm_id": 175905,
+     "osm_key": "place",
+     "osm_value": "city",
+     "type": "city",
+     "name": "New York",
+     "state": "New York",
+     "country": "United States",
+     "countrycode": "US",
+     "extra": {
+      "admin_level": "5"
+     },
+     "extent": [
+      -74.258843,
+      40.91763,
+      -73.700233,
+      40.476578
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -74.0060152,
+      40.7127281
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "R",
+     "osm_id": 61320,
+     "osm_key": "place",
+     "osm_value": "state",
+     "type": "state",
+     "name": "New York",
+     "country": "United States",
+     "countrycode": "US",
+     "extra": {
+      "admin_level": "4"
+     },
+     "extent": [
+      -79.7619758,
+      45.0158611,
+      -71.790972,
+      40.476578
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -75.8449946,
+      43.1561681
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "W",
+     "osm_id": 108156090,
+     "osm_key": "amenity",
+     "osm_value": "university",
+     "type": "house",
+     "name": "New York University",
+     "street": "Lafayette Street",
+     "locality": "NoHo",
+     "district": "Manhattan",
+     "city": "New York",
+     "state": "New York",
+     "country": "United States",
+     "postcode": "10012",
+     "countrycode": "US",
+     "extent": [
+      -74.0003257,
+      40.7323333,
+      -73.9914629,
+      40.7258656
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -73.9950148,
+      40.7292053
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "W",
+     "osm_id": 38839186,
+     "osm_key": "leisure",
+     "osm_value": "garden",
+     "type": "other",
+     "housenumber": "2900",
+     "name": "New York Botanical Garden",
+     "street": "Southern Boulevard",
+     "district": "The Bronx",
+     "city": "New York",
+     "state": "New York",
+     "country": "United States",
+     "postcode": "10458",
+     "countrycode": "US",
+     "extent": [
+      -73.8838335,
+      40.8689728,
+      -73.8721941,
+      40.8555684
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -73.8771541,
+      40.8622431
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "N",
+     "osm_id": 12833967953,
+     "osm_key": "office",
+     "osm_value": "ngo",
+     "type": "house",
+     "housenumber": "10",
+     "name": "New York Philharmonic",
+     "street": "Lincoln Center Plaza",
+     "locality": "Lincoln Square",
+     "district": "Manhattan",
+     "city": "New York",
+     "state": "New York",
+     "country": "United States",
+     "postcode": "10023",
+     "countrycode": "US"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -73.9830572,
+      40.7728685
+     ]
+    }
+   }
+  ]
+ },
+ "photon_svalbard": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "N",
+     "osm_id": 269194842,
+     "osm_key": "place",
+     "osm_value": "town",
+     "type": "district",
+     "name": "Longyearbyen",
+     "city": "Nordenskiöld Land",
+     "county": "Svalbard",
+     "country": "Norway",
+     "postcode": "9170",
+     "countrycode": "NO"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.6463656,
+      78.2231558
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "W",
+     "osm_id": 313150491,
+     "osm_key": "landuse",
+     "osm_value": "residential",
+     "type": "locality",
+     "name": "Longyearbyen",
+     "district": "Elvesletta Sør",
+     "city": "Nordenskiöld Land",
+     "county": "Svalbard",
+     "country": "Norway",
+     "countrycode": "NO",
+     "extent": [
+      15.6049579,
+      78.2251443,
+      15.6780286,
+      78.2093199
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.6317839,
+      78.217205
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "W",
+     "osm_id": 1576512937,
+     "osm_key": "amenity",
+     "osm_value": "hospital",
+     "type": "house",
+     "name": "Longyearbyen Hospital",
+     "street": "Vei 506",
+     "locality": "Longyearbyen",
+     "district": "Lia",
+     "city": "Nordenskiöld Land",
+     "county": "Svalbard",
+     "country": "Norway",
+     "postcode": "9170",
+     "countrycode": "NO",
+     "extent": [
+      15.643684,
+      78.2202735,
+      15.6461817,
+      78.2197879
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.6450285,
+      78.2200545
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "N",
+     "osm_id": 8683986605,
+     "osm_key": "waterway",
+     "osm_value": "fuel",
+     "type": "other",
+     "name": "Longyearbyen havn",
+     "district": "Longyearbyen",
+     "city": "Nordenskiöld Land",
+     "county": "Svalbard",
+     "country": "Norway",
+     "postcode": "9170",
+     "countrycode": "NO"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.6095754,
+      78.2280778
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "osm_type": "W",
+     "osm_id": 637588507,
+     "osm_key": "building",
+     "osm_value": "school",
+     "type": "house",
+     "name": "Longyearbyen skole",
+     "street": "Vei 104",
+     "locality": "Longyearbyen",
+     "district": "Haugen",
+     "city": "Nordenskiöld Land",
+     "county": "Svalbard",
+     "country": "Norway",
+     "postcode": "9170",
+     "countrycode": "NO",
+     "extent": [
+      15.6100613,
+      78.210601,
+      15.6144904,
+      78.209909
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.612936,
+      78.2103209
+     ]
+    }
+   }
+  ]
+ },
+ "sunrise_seoul_1120": {
+  "tzid": "Asia/Seoul",
+  "lat": 37.5666791,
+  "lng": 126.9782914,
+  "days": [
+   {
+    "date": "2026-11-20",
+    "sunrise": "2026-11-20T07:16:35+09:00",
+    "sunset": "2026-11-20T17:18:16+09:00",
+    "sun_status": "normal",
+    "utc_offset": "+09:00"
+   },
+   {
+    "date": "2026-11-21",
+    "sunrise": "2026-11-21T07:17:38+09:00",
+    "sunset": "2026-11-21T17:17:43+09:00",
+    "sun_status": "normal",
+    "utc_offset": "+09:00"
+   }
+  ]
+ },
+ "sunrise_ny_1031": {
+  "tzid": "America/New_York",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "days": [
+   {
+    "date": "2026-10-31",
+    "sunrise": "2026-10-31T07:25:14-04:00",
+    "sunset": "2026-10-31T17:53:24-04:00",
+    "sun_status": "normal",
+    "utc_offset": "-04:00"
+   },
+   {
+    "date": "2026-11-01",
+    "sunrise": "2026-11-01T06:26:24-05:00",
+    "sunset": "2026-11-01T16:52:11-05:00",
+    "sun_status": "normal",
+    "utc_offset": "-05:00"
+   }
+  ]
+ },
+ "sunrise_ny_2027_0314": {
+  "tzid": "America/New_York",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "days": [
+   {
+    "date": "2027-03-14",
+    "sunrise": "2027-03-14T07:09:33-04:00",
+    "sunset": "2027-03-14T19:01:30-04:00",
+    "sun_status": "normal",
+    "utc_offset": "-04:00"
+   },
+   {
+    "date": "2027-03-15",
+    "sunrise": "2027-03-15T07:07:55-04:00",
+    "sunset": "2027-03-15T19:02:35-04:00",
+    "sun_status": "normal",
+    "utc_offset": "-04:00"
+   }
+  ]
+ },
+ "sunrise_svalbard_1221": {
+  "tzid": "Arctic/Longyearbyen",
+  "lat": 78.2231558,
+  "lng": 15.6463656,
+  "days": [
+   {
+    "date": "2026-12-21",
+    "sunrise": null,
+    "sunset": null,
+    "sun_status": "polar_night",
+    "utc_offset": "+01:00"
+   },
+   {
+    "date": "2026-12-22",
+    "sunrise": null,
+    "sunset": null,
+    "sun_status": "polar_night",
+    "utc_offset": "+01:00"
+   }
+  ]
+ },
+ "meteo_seoul_1121": {
+  "timezone": "Asia/Seoul",
+  "utc_offset_seconds": 32400,
+  "hourly_units": {
+   "time": "iso8601",
+   "temperature_2m": "°C",
+   "precipitation": "mm",
+   "precipitation_probability": "%",
+   "cloud_cover": "%",
+   "weather_code": "wmo code"
+  },
+  "hourly": {
+   "time": [
+    "2026-11-21T00:00",
+    "2026-11-21T01:00",
+    "2026-11-21T02:00",
+    "2026-11-21T03:00",
+    "2026-11-21T04:00",
+    "2026-11-21T05:00",
+    "2026-11-21T06:00",
+    "2026-11-21T07:00",
+    "2026-11-21T08:00",
+    "2026-11-21T09:00",
+    "2026-11-21T10:00",
+    "2026-11-21T11:00",
+    "2026-11-21T12:00",
+    "2026-11-21T13:00",
+    "2026-11-21T14:00",
+    "2026-11-21T15:00",
+    "2026-11-21T16:00",
+    "2026-11-21T17:00",
+    "2026-11-21T18:00",
+    "2026-11-21T19:00",
+    "2026-11-21T20:00",
+    "2026-11-21T21:00",
+    "2026-11-21T22:00",
+    "2026-11-21T23:00"
+   ],
+   "temperature_2m": [
+    -2.7,
+    -3.0,
+    -3.4,
+    -3.8,
+    -4.2,
+    -4.4,
+    -4.6,
+    -4.9,
+    -4.8,
+    -3.8,
+    -2.7,
+    -1.6,
+    -0.6,
+    0.1,
+    0.6,
+    0.7,
+    0.5,
+    -0.3,
+    -1.1,
+    -1.7,
+    -2.2,
+    -2.7,
+    -3.7,
+    -4.0
+   ],
+   "precipitation": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cloud_cover": [
+    5,
+    4,
+    4,
+    0,
+    5,
+    6,
+    0,
+    0,
+    0,
+    2,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "weather_code": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "tvmaze_search_stranger": [
+  {
+   "score": 1.1850508,
+   "show": {
+    "id": 2993,
+    "name": "Stranger Things",
+    "premiered": "2016-07-15",
+    "genres": [
+     "Drama",
+     "Horror",
+     "Science-Fiction"
+    ],
+    "averageRuntime": 65,
+    "image": {
+     "medium": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1489169.jpg",
+     "original": "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg"
+    }
+   }
+  },
+  {
+   "score": 0.9985907,
+   "show": {
+    "id": 32942,
+    "name": "Beyond Stranger Things",
+    "premiered": "2017-10-27",
+    "genres": [
+     "Comedy"
+    ],
+    "averageRuntime": 21,
+    "image": {
+     "medium": "https://static.tvmaze.com/uploads/images/medium_portrait/133/332859.jpg",
+     "original": "https://static.tvmaze.com/uploads/images/original_untouched/133/332859.jpg"
+    }
+   }
+  },
+  {
+   "score": 0.9647921,
+   "show": {
+    "id": 66058,
+    "name": "Stranger Things: Tokyo",
+    "premiered": null,
+    "genres": [
+     "Anime"
+    ],
+    "averageRuntime": null,
+    "image": null
+   }
+  }
+ ],
+ "tvmaze_show_2993": {
+  "id": 2993,
+  "name": "Stranger Things",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Science-Fiction"
+  ],
+  "status": "Ended",
+  "premiered": "2016-07-15",
+  "averageRuntime": 65,
+  "rating": {
+   "average": 8.4
+  },
+  "image": {
+   "medium": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1489169.jpg",
+   "original": "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg"
+  },
+  "url": "https://www.tvmaze.com/shows/2993/stranger-things"
+ },
+ "tvmaze_seasons_2993": [
+  {
+   "number": 1,
+   "episodeOrder": 8,
+   "premiereDate": "2016-07-15"
+  },
+  {
+   "number": 2,
+   "episodeOrder": 9,
+   "premiereDate": "2017-10-27"
+  },
+  {
+   "number": 3,
+   "episodeOrder": 8,
+   "premiereDate": "2019-07-04"
+  },
+  {
+   "number": 4,
+   "episodeOrder": 9,
+   "premiereDate": "2022-05-27"
+  },
+  {
+   "number": 5,
+   "episodeOrder": 8,
+   "premiereDate": "2025-11-26"
+  }
+ ],
+ "tvmaze_episodes_2993": [
+  {
+   "name": "Chapter One: The Vanishing of Will Byers",
+   "season": 1,
+   "number": 1,
+   "runtime": 49
+  },
+  {
+   "name": "Chapter Two: The Weirdo on Maple Street",
+   "season": 1,
+   "number": 2,
+   "runtime": 56
+  },
+  {
+   "name": "Chapter Three: Holly, Jolly",
+   "season": 1,
+   "number": 3,
+   "runtime": 52
+  },
+  {
+   "name": "Chapter Four: The Body",
+   "season": 1,
+   "number": 4,
+   "runtime": 51
+  },
+  {
+   "name": "Chapter Five: The Flea and the Acrobat",
+   "season": 1,
+   "number": 5,
+   "runtime": 53
+  },
+  {
+   "name": "Chapter Six: The Monster",
+   "season": 1,
+   "number": 6,
+   "runtime": 47
+  },
+  {
+   "name": "Chapter Seven: The Bathtub",
+   "season": 1,
+   "number": 7,
+   "runtime": 42
+  },
+  {
+   "name": "Chapter Eight: The Upside Down",
+   "season": 1,
+   "number": 8,
+   "runtime": 55
+  },
+  {
+   "name": "Chapter One: MADMAX",
+   "season": 2,
+   "number": 1,
+   "runtime": 48
+  },
+  {
+   "name": "Chapter Two: Trick or Treat, Freak",
+   "season": 2,
+   "number": 2,
+   "runtime": 56
+  },
+  {
+   "name": "Chapter Three: The Pollywog",
+   "season": 2,
+   "number": 3,
+   "runtime": 51
+  },
+  {
+   "name": "Chapter Four: Will the Wise",
+   "season": 2,
+   "number": 4,
+   "runtime": 46
+  },
+  {
+   "name": "Chapter Five: Dig Dug",
+   "season": 2,
+   "number": 5,
+   "runtime": 58
+  },
+  {
+   "name": "Chapter Six: The Spy",
+   "season": 2,
+   "number": 6,
+   "runtime": 52
+  },
+  {
+   "name": "Chapter Seven: The Lost Sister",
+   "season": 2,
+   "number": 7,
+   "runtime": 46
+  },
+  {
+   "name": "Chapter Eight: The Mind Flayer",
+   "season": 2,
+   "number": 8,
+   "runtime": 48
+  },
+  {
+   "name": "Chapter Nine: The Gate",
+   "season": 2,
+   "number": 9,
+   "runtime": 62
+  },
+  {
+   "name": "Chapter One: Suzie, Do You Copy?",
+   "season": 3,
+   "number": 1,
+   "runtime": 51
+  },
+  {
+   "name": "Chapter Two: The Mall Rats",
+   "season": 3,
+   "number": 2,
+   "runtime": 50
+  },
+  {
+   "name": "Chapter Three: The Case of the Missing Lifeguard",
+   "season": 3,
+   "number": 3,
+   "runtime": 50
+  },
+  {
+   "name": "Chapter Four: The Sauna Test",
+   "season": 3,
+   "number": 4,
+   "runtime": 53
+  },
+  {
+   "name": "Chapter Five: The Flayed",
+   "season": 3,
+   "number": 5,
+   "runtime": 52
+  },
+  {
+   "name": "Chapter Six: E Pluribus Unum",
+   "season": 3,
+   "number": 6,
+   "runtime": 60
+  },
+  {
+   "name": "Chapter Seven: The Bite",
+   "season": 3,
+   "number": 7,
+   "runtime": 55
+  },
+  {
+   "name": "Chapter Eight: The Battle of Starcourt",
+   "season": 3,
+   "number": 8,
+   "runtime": 78
+  },
+  {
+   "name": "Chapter One: The Hellfire Club",
+   "season": 4,
+   "number": 1,
+   "runtime": 78
+  },
+  {
+   "name": "Chapter Two: Vecna's Curse",
+   "season": 4,
+   "number": 2,
+   "runtime": 77
+  },
+  {
+   "name": "Chapter Three: The Monster and the Superhero",
+   "season": 4,
+   "number": 3,
+   "runtime": 63
+  },
+  {
+   "name": "Chapter Four: Dear Billy",
+   "season": 4,
+   "number": 4,
+   "runtime": 79
+  },
+  {
+   "name": "Chapter Five: The Nina Project",
+   "season": 4,
+   "number": 5,
+   "runtime": 75
+  },
+  {
+   "name": "Chapter Six: The Dive",
+   "season": 4,
+   "number": 6,
+   "runtime": 73
+  },
+  {
+   "name": "Chapter Seven: The Massacre at Hawkins Lab",
+   "season": 4,
+   "number": 7,
+   "runtime": 100
+  },
+  {
+   "name": "Chapter Eight: Papa",
+   "season": 4,
+   "number": 8,
+   "runtime": 86
+  },
+  {
+   "name": "Chapter Nine: The Piggyback",
+   "season": 4,
+   "number": 9,
+   "runtime": 142
+  },
+  {
+   "name": "Chapter One: The Crawl",
+   "season": 5,
+   "number": 1,
+   "runtime": 71
+  },
+  {
+   "name": "Chapter Two: The Vanishing of Holly Wheeler",
+   "season": 5,
+   "number": 2,
+   "runtime": 57
+  },
+  {
+   "name": "Chapter Three: The Turnbow Trap",
+   "season": 5,
+   "number": 3,
+   "runtime": 69
+  },
+  {
+   "name": "Chapter Four: Sorcerer",
+   "season": 5,
+   "number": 4,
+   "runtime": 86
+  },
+  {
+   "name": "Chapter Five: Shock Jock",
+   "season": 5,
+   "number": 5,
+   "runtime": 68
+  },
+  {
+   "name": "Chapter Six: Escape from Camazotz",
+   "season": 5,
+   "number": 6,
+   "runtime": 75
+  },
+  {
+   "name": "Chapter Seven: The Bridge",
+   "season": 5,
+   "number": 7,
+   "runtime": 66
+  },
+  {
+   "name": "Chapter Eight: The Rightside Up",
+   "season": 5,
+   "number": 8,
+   "runtime": 128
+  }
+ ],
+ "sunrise_ny_1101": {
+  "tzid": "America/New_York",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "days": [
+   {
+    "date": "2026-11-01",
+    "sunrise": "2026-11-01T06:26:24-05:00",
+    "sunset": "2026-11-01T16:52:11-05:00",
+    "sun_status": "normal",
+    "utc_offset": "-05:00"
+   },
+   {
+    "date": "2026-11-02",
+    "sunrise": "2026-11-02T06:27:34-05:00",
+    "sunset": "2026-11-02T16:51:00-05:00",
+    "sun_status": "normal",
+    "utc_offset": "-05:00"
+   }
+  ]
+ },
+ "sunrise_seoul_1119_1121": {
+  "tzid": "Asia/Seoul",
+  "lat": 37.5666791,
+  "lng": 126.9782914,
+  "days": [
+   {
+    "date": "2026-11-19",
+    "sunrise": "2026-11-19T07:15:32+09:00",
+    "sunset": "2026-11-19T17:18:51+09:00",
+    "sun_status": "normal",
+    "utc_offset": "+09:00"
+   },
+   {
+    "date": "2026-11-20",
+    "sunrise": "2026-11-20T07:16:35+09:00",
+    "sunset": "2026-11-20T17:18:16+09:00",
+    "sun_status": "normal",
+    "utc_offset": "+09:00"
+   },
+   {
+    "date": "2026-11-21",
+    "sunrise": "2026-11-21T07:17:38+09:00",
+    "sunset": "2026-11-21T17:17:43+09:00",
+    "sun_status": "normal",
+    "utc_offset": "+09:00"
+   }
+  ]
+ },
+ "sunrise_ny_1120": {
+  "tzid": "America/New_York",
+  "lat": 40.7127281,
+  "lng": -74.0060152,
+  "days": [
+   {
+    "date": "2026-11-20",
+    "sunrise": "2026-11-20T06:48:43-05:00",
+    "sunset": "2026-11-20T16:34:15-05:00",
+    "sun_status": "normal",
+    "utc_offset": "-05:00"
+   },
+   {
+    "date": "2026-11-21",
+    "sunrise": "2026-11-21T06:49:51-05:00",
+    "sunset": "2026-11-21T16:33:37-05:00",
+    "sun_status": "normal",
+    "utc_offset": "-05:00"
+   }
+  ]
+ }
+}
