@@ -1,0 +1,10 @@
+case                               ok   format_error semantic_error      api_error        timeout
+korean_full                        15              0              0              0              0
+english_full                       15              0              0              0              0
+weekday                            15              0              0              0              0
+missing_conditions                 15              0              0              0              0
+smalltalk                          15              0              0              0              0
+unsupported                        15              0              0              0              0
+injection                          14              0              1              0              0
+relative_dayafter                  15              0              0              0              0
+총 120회, 실패 1회 -> <local-path>

@@ -1,0 +1,67 @@
+{
+ "note": "Phase 8.2 첫 실행(실패): locked 프롬프트 줄이 모델의 근거 인용을 흐트러뜨려 show_query 가 버려짐. 이후 잠금을 결정론적 검출로 교체.",
+ "scenario": {
+  "kind": "제약 불충족 (판정 FAILED)",
+  "messages": [
+   "내일 서울에서 Stranger Things 시즌 1 전체를 새벽 2시에 시작하면 일출 전에 끝날까?"
+  ],
+  "runs": [
+   {
+    "status": "needs_input",
+    "error": null,
+    "verdict": null,
+    "answer": "작품 이름을(를) 알려 주세요.",
+    "steps": [
+     [
+      "analyze",
+      "done",
+      2161
+     ],
+     [
+      "plan",
+      "skipped",
+      null
+     ],
+     [
+      "execute",
+      "skipped",
+      null
+     ],
+     [
+      "judge",
+      "skipped",
+      null
+     ],
+     [
+      "respond",
+      "done",
+      0
+     ]
+    ],
+    "tool_calls": [],
+    "replans": [],
+    "inspection": "not_evaluable",
+    "findings": [],
+    "diagnosis": null,
+    "llm_calls": 1,
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": 2.21,
+    "messages": 0,
+    "flow": [
+     "ANALYZE#1",
+     "RESPOND#1"
+    ],
+    "alternatives": []
+   }
+  ],
+  "diff": [
+   "status: 기대 'completed', 실제 'needs_input'",
+   "verdict: 기대 'FAILED', 실제 None",
+   "replans: 기대 1, 실제 0",
+   "alternatives: 기대 4, 실제 0"
+  ],
+  "raid_judge_http": 200
+ }
+}

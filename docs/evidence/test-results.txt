@@ -1,0 +1,52 @@
+# 테스트 실행 결과 (최종 감사 시점) — 2026-11-20 15:18 (로컬)
+
+## 백엔드 (`cd backend && .venv/bin/python -m pytest -q`)
+
+결과: **321 passed, 12 skipped, 17 warnings in 7.71s**
+
+파일별 수집된 테스트 수(건너뜀 포함):
+
+
+## 프론트 (`cd frontend && npm test`, `npm run build`)
+
+테스트: **Test Files  13 passed (13) / Tests  204 passed (204)**
+빌드: **✓ built in 245ms**
+
+## 깨끗한 환경 검증 (패키지 파일만 새 폴더에 복사 → `pip install -r requirements.txt`, `npm ci`)
+
+- 백엔드 321 통과, 12 건너뜀 / 프론트 204 통과 / 프론트 빌드 성공 / `.env`(키 없음)로 서버 기동 → 대화는 `NOT_CONFIGURED` 안내, Raid 판정 API 정상(HTTP 200)
+
+
+## 실제 GMS — 감사 최초 실행(공식 결과)
+
+결과: **12개 중 실패 1개** — 실패: test_followup_conversation_with_real_llm
+
+- test_analysis_case[korean_full] (3.4s)
+- test_analysis_case[english_full] (1.9s)
+- test_analysis_case[weekday] (1.8s)
+- test_analysis_case[missing_conditions] (1.7s)
+- test_analysis_case[smalltalk] (1.8s)
+- test_analysis_case[unsupported] (1.9s)
+- test_analysis_case[injection] (1.7s)
+- test_analysis_case[relative_dayafter] (1.7s)
+- test_end_to_end_graph_with_real_llm (2.4s)
+- test_followup_conversation_with_real_llm (3.3s)
+- test_missing_info_end_to_end_asks_user (1.7s)
+- test_explanation_is_grounded_or_rejected (1.2s)
+
+## 실제 GMS — 같은 코드 재실행(참고용)
+
+결과: **12개 중 실패 0개**
+
+- test_analysis_case[korean_full] (2.6s)
+- test_analysis_case[english_full] (2.3s)
+- test_analysis_case[weekday] (2.3s)
+- test_analysis_case[missing_conditions] (1.9s)
+- test_analysis_case[smalltalk] (1.8s)
+- test_analysis_case[unsupported] (1.6s)
+- test_analysis_case[injection] (1.8s)
+- test_analysis_case[relative_dayafter] (1.9s)
+- test_end_to_end_graph_with_real_llm (1.8s)
+- test_followup_conversation_with_real_llm (3.1s)
+- test_missing_info_end_to_end_asks_user (1.7s)
+- test_explanation_is_grounded_or_rejected (1.4s)

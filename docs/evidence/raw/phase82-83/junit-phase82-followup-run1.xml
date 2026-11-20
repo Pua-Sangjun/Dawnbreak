@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="5" time="42.652" timestamp="2026-11-20T15:37:30.945535+09:00" hostname="lyusangjun-ui-MacBookPro.local"><testcase classname="tests.live.test_gms_live" name="test_followup_analysis_with_context_repeated[standalone_time]" time="9.480"><failure message="AssertionError: 1/5 실패: [(4, ['기대 plan_raid + start 만, 실제 plan_raid {}'])]&#10;assert not [(4, ['기대 plan_raid + start 만, 실제 plan_raid {}'])]">llm = &lt;app.agent.llm.GmsLLM object at 0x10b3502f0&gt;, case_id = 'standalone_time'
+
+    @pytest.mark.parametrize("case_id", list(FOLLOWUPS))
+    def test_followup_analysis_with_context_repeated(llm, case_id):
+        """같은 후속 질문을 여러 번 보내 모든 시도를 기록한다. 하나라도 실패하면 테스트는 실패하고, 실패한 시도와 재시도 결과가 모두 JSONL 에 남는다."""
+        message, previous, check_fn = FOLLOWUPS[case_id]
+        failures = []
+        for attempt in range(1, FOLLOWUP_REPS + 1):
+            try:
+                raw = llm.analyze(message, {"today": TODAY, "previous": previous})
+            except LLMError as exc:
+                observe(case=f"followup:{case_id}", stage="llm", attempt=attempt, error=exc.code, cause=exc.cause_type)
+                failures.append((attempt, f"LLM {exc.code}"))
+                continue
+            out = analyzer.validate_analysis(raw, message, TODAY)
+            problems = check_fn(out)
+            observe(case=f"followup:{case_id}", stage="validated", attempt=attempt, intent=out["intent"], slots=out["slots"], dropped=out["dropped"], problems=problems)
+            if problems:
+                failures.append((attempt, problems))
+&gt;       assert not failures, f"{len(failures)}/{FOLLOWUP_REPS} 실패: {failures}"
+E       AssertionError: 1/5 실패: [(4, ['기대 plan_raid + start 만, 실제 plan_raid {}'])]
+E       assert not [(4, ['기대 plan_raid + start 만, 실제 plan_raid {}'])]
+
+tests/live/test_gms_live.py:147: AssertionError</failure></testcase><testcase classname="tests.live.test_gms_live" name="test_followup_analysis_with_context_repeated[time_change_with_context]" time="8.677" /><testcase classname="tests.live.test_gms_live" name="test_followup_analysis_with_context_repeated[unsupported_with_time]" time="8.282" /><testcase classname="tests.live.test_gms_live" name="test_followup_analysis_with_context_repeated[ambiguous_time]" time="8.176" /><testcase classname="tests.live.test_gms_live" name="test_followup_analysis_with_context_repeated[switch_show]" time="7.907" /></testsuite></testsuites>

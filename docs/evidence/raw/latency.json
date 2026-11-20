@@ -1,0 +1,128 @@
+{
+ "순차(변경 전)": {
+  "runs": [
+   {
+    "wall_s": 7.97,
+    "analyze_ms": 2002,
+    "execute_ms": 5527,
+    "judge_ms": 414,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 8.17,
+    "analyze_ms": 2117,
+    "execute_ms": 5691,
+    "judge_ms": 323,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 8.44,
+    "analyze_ms": 2220,
+    "execute_ms": 5664,
+    "judge_ms": 521,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 8.15,
+    "analyze_ms": 1990,
+    "execute_ms": 5569,
+    "judge_ms": 521,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 8.6,
+    "analyze_ms": 2104,
+    "execute_ms": 5946,
+    "judge_ms": 477,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   }
+  ],
+  "median_wall_s": 8.17,
+  "min_wall_s": 7.97,
+  "max_wall_s": 8.6,
+  "median_execute_ms": 5664
+ },
+ "병렬(변경 후)": {
+  "runs": [
+   {
+    "wall_s": 6.34,
+    "analyze_ms": 2201,
+    "execute_ms": 3594,
+    "judge_ms": 521,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 7.08,
+    "analyze_ms": 2744,
+    "execute_ms": 3760,
+    "judge_ms": 519,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 5.85,
+    "analyze_ms": 1910,
+    "execute_ms": 3579,
+    "judge_ms": 325,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 6.11,
+    "analyze_ms": 2131,
+    "execute_ms": 3627,
+    "judge_ms": 309,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   },
+   {
+    "wall_s": 6.23,
+    "analyze_ms": 2189,
+    "execute_ms": 3549,
+    "judge_ms": 421,
+    "tool_calls": 8,
+    "llm_calls": 1,
+    "photon_calls": 1,
+    "status": "completed",
+    "verdict": "SUCCESS"
+   }
+  ],
+  "median_wall_s": 6.23,
+  "min_wall_s": 5.85,
+  "max_wall_s": 7.08,
+  "median_execute_ms": 3594
+ }
+}

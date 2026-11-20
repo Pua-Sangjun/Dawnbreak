@@ -1,0 +1,1463 @@
+{
+ "scenarios": {
+  "one_shot": {
+   "kind": "한 번에 충족",
+   "messages": [
+    "내일 서울에서 Stranger Things 시즌 1 전체를 밤 11시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2252
+      ],
+      [
+       "plan",
+       "done",
+       1
+      ],
+      [
+       "execute",
+       "done",
+       3609
+      ],
+      [
+       "judge",
+       "done",
+       466
+      ],
+      [
+       "respond",
+       "done",
+       1
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 6.39,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "replan_upstream": {
+   "kind": "재계획 필요 (장애 주입: TVMaze 검색 1회 실패)",
+   "messages": [
+    "내일 서울에서 Stranger Things 시즌 1 전체를 밤 11시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2078
+      ],
+      [
+       "plan",
+       "done",
+       0
+      ],
+      [
+       "execute",
+       "done",
+       3621
+      ],
+      [
+       "judge",
+       "done",
+       829
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "UPSTREAM"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [
+      "upstream_error"
+     ],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 8.96,
+     "messages": 6
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "replan_limit": {
+   "kind": "상한 도달 (장애 주입: TVMaze 검색 항상 실패)",
+   "messages": [
+    "내일 서울에서 Stranger Things 시즌 1 전체를 밤 11시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "failed",
+     "error": "REPLAN_LIMIT",
+     "verdict": null,
+     "answer": "외부 정보를 가져오지 못해 여러 번 다시 시도했지만 끝내 실패했어요. 잠시 후 다시 시도해 주세요.",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2086
+      ],
+      [
+       "plan",
+       "done",
+       1
+      ],
+      [
+       "execute",
+       "failed",
+       1
+      ],
+      [
+       "judge",
+       "skipped",
+       null
+      ],
+      [
+       "respond",
+       "failed",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "UPSTREAM"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "search_candidates",
+       "UPSTREAM"
+      ],
+      [
+       "search_candidates",
+       "UPSTREAM"
+      ],
+      [
+       "search_candidates",
+       "UPSTREAM"
+      ]
+     ],
+     "replans": [
+      "upstream_error",
+      "upstream_error",
+      "upstream_error"
+     ],
+     "inspection": "anomaly",
+     "findings": [
+      "repeated_tool_call",
+      "excessive_replanning"
+     ],
+     "diagnosis": {
+      "status": "ok",
+      "text": "planner(또는 상위 제어 로직)가 search_candidates 호출을 반복하고(총 4회) upstream_error 발생 후에도 재계획을 3회까지 진행해 REPLAN_LIMIT에 도달한 이상 케이스입니다. 조치로는 search_candidates에서 upstream_error가 난 경우 즉시 중단/백오프하고, 재시도 조건(최대 횟수, 지수 백오프, 대체 경로)을 줄이거나 다른 도구로 fallback 하도록 재계획 정책을 수정하면 됩니다."
+     },
+     "llm_calls": 2,
+     "llm_by_agent": {
+      "planner": 1,
+      "logger": 1
+     },
+     "wall_s": 8.48,
+     "messages": 12
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "tool_failure": {
+   "kind": "Tool 하나 실패 (장애 주입: Open-Meteo 항상 실패) + 이어서 다른 요청",
+   "messages": [
+    "내일 서울에서 Stranger Things 시즌 1 전체를 밤 11시에 시작하면 일출 전에 끝날까?",
+    "그럼 새벽 2시에 시작하면?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2219
+      ],
+      [
+       "plan",
+       "done",
+       1
+      ],
+      [
+       "execute",
+       "done",
+       3591
+      ],
+      [
+       "judge",
+       "done",
+       439
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "UPSTREAM"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 6.28,
+     "messages": 3
+    },
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "FAILED",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 02:00에 시작하면 08:45에 끝나요. 일출은 07:17예요. 일출보다 88분 늦어요. Sunrise Breach. 늦어도 00:32에는 시작해야 해요.",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       1687
+      ],
+      [
+       "plan",
+       "done",
+       0
+      ],
+      [
+       "execute",
+       "done",
+       1
+      ],
+      [
+       "judge",
+       "done",
+       1
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "get_night_weather",
+       "UPSTREAM"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 1.72,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "no_tool": {
+   "kind": "Tool 불필요",
+   "messages": [
+    "안녕하세요! 뭘 할 수 있어요?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": null,
+     "answer": "저는 Commander 의 Raid 를 도와요. 예) “내일 서울에서 기묘한 이야기 시즌 1 전체를 밤 11시에 시작하면 일출 전에 끝날까?” 작품·도시·날짜를 알려 주세요.",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2018
+      ],
+      [
+       "plan",
+       "skipped",
+       null
+      ],
+      [
+       "execute",
+       "skipped",
+       null
+      ],
+      [
+       "judge",
+       "skipped",
+       null
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [],
+     "replans": [],
+     "inspection": "not_evaluable",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 2.06,
+     "messages": 0
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "korean_title": {
+   "kind": "한글 제목 (대조군: 첫 검색 성공)",
+   "messages": [
+    "내일 서울에서 기묘한 이야기 시즌 1 전체를 밤 11시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2195
+      ],
+      [
+       "plan",
+       "done",
+       1
+      ],
+      [
+       "execute",
+       "done",
+       3542
+      ],
+      [
+       "judge",
+       "done",
+       535
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 6.3,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "native_title_no_result": {
+   "kind": "결과 없음 → Worker 인자 수정 (실제 NO_RESULT)",
+   "messages": [
+    "내일 서울에서 스타트렉 더 넥스트 제너레이션 시즌 1 1~3화를 밤 11시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "Star Trek: The Next Generation 시즌 1 3편(3시간 0분)을 Seoul, 2026-11-21 23:00에 시작하면 02:00에 끝나요. 일출은 07:18예요. 일출까지 318분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       1887
+      ],
+      [
+       "plan",
+       "done",
+       0
+      ],
+      [
+       "execute",
+       "done",
+       5998
+      ],
+      [
+       "judge",
+       "done",
+       523
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "NO_RESULT"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 2,
+     "llm_by_agent": {
+      "planner": 1,
+      "worker": 1
+     },
+     "wall_s": 8.44,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "noisy_title_no_result": {
+   "kind": "결과 없음 → Worker 인자 수정 (군더더기가 붙은 제목)",
+   "messages": [
+    "내일 서울에서 넷플릭스 오리지널 기묘한 이야기 시리즈 시즌 1 전체를 밤 11시에 시작하면?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       1905
+      ],
+      [
+       "plan",
+       "done",
+       0
+      ],
+      [
+       "execute",
+       "done",
+       7601
+      ],
+      [
+       "judge",
+       "done",
+       616
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "NO_RESULT"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "search_candidates",
+       "NO_RESULT"
+      ],
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 3,
+     "llm_by_agent": {
+      "planner": 1,
+      "worker": 2
+     },
+     "wall_s": 10.18,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "missing_conditions": {
+   "kind": "필수 조건 누락",
+   "messages": [
+    "Stranger Things 정주행하고 싶어"
+   ],
+   "runs": [
+    {
+     "status": "needs_input",
+     "error": null,
+     "verdict": null,
+     "answer": "도시, 날짜을(를) 알려 주세요.",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       1819
+      ],
+      [
+       "plan",
+       "skipped",
+       null
+      ],
+      [
+       "execute",
+       "skipped",
+       null
+      ],
+      [
+       "judge",
+       "skipped",
+       null
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [],
+     "replans": [],
+     "inspection": "not_evaluable",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 1.89,
+     "messages": 0
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "sunrise_breach": {
+   "kind": "제약 불충족 (판정 FAILED)",
+   "messages": [
+    "내일 서울에서 Stranger Things 시즌 1 전체를 새벽 2시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "FAILED",
+     "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 02:00에 시작하면 08:45에 끝나요. 일출은 07:17예요. 일출보다 88분 늦어요. Sunrise Breach. 늦어도 00:32에는 시작해야 해요.\n참고로 시작 시각 날씨는 맑음, -3.2°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2320
+      ],
+      [
+       "plan",
+       "done",
+       1
+      ],
+      [
+       "execute",
+       "done",
+       3527
+      ],
+      [
+       "judge",
+       "done",
+       459
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 6.39,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "excluded_episode": {
+   "kind": "제외 후보와 사유 (러닝타임이 비어 있는 실제 회차)",
+   "messages": [
+    "내일 서울에서 The Lord of the Rings: The Rings of Power 시즌 3 전체를 밤 11시에 시작하면 일출 전에 끝날까?"
+   ],
+   "runs": [
+    {
+     "status": "completed",
+     "error": null,
+     "verdict": "SUCCESS",
+     "answer": "The Lord of the Rings: The Rings of Power 시즌 3 7편(7시간 30분)을 Seoul, 2026-11-21 23:00에 시작하면 06:30에 끝나요. 일출은 07:18예요. 일출까지 48분 여유가 있어요. Raid Cleared.\n8화는 러닝타임 정보가 없어 계산에서 제외했어요.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요).",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       3196
+      ],
+      [
+       "plan",
+       "done",
+       1
+      ],
+      [
+       "execute",
+       "done",
+       3409
+      ],
+      [
+       "judge",
+       "done",
+       344
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_night_weather",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ],
+      [
+       "get_dawn",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ],
+      [
+       "get_free_busy",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 7.02,
+     "messages": 3
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  },
+  "ambiguous_place": {
+   "kind": "모호한 도시 (되묻기)",
+   "messages": [
+    "내일 Springfield에서 The Simpsons 시즌 1 전체를 밤 11시에 시작하면?"
+   ],
+   "runs": [
+    {
+     "status": "needs_input",
+     "error": null,
+     "verdict": null,
+     "answer": "같은 이름의 도시가 여러 곳 있어요. 어느 곳인가요?",
+     "steps": [
+      [
+       "analyze",
+       "done",
+       2574
+      ],
+      [
+       "plan",
+       "done",
+       0
+      ],
+      [
+       "execute",
+       "done",
+       4292
+      ],
+      [
+       "judge",
+       "skipped",
+       null
+      ],
+      [
+       "respond",
+       "done",
+       0
+      ]
+     ],
+     "tool_calls": [
+      [
+       "search_candidates",
+       "ok"
+      ],
+      [
+       "search_places",
+       "ok"
+      ],
+      [
+       "get_show_details",
+       "ok"
+      ],
+      [
+       "get_show_runtime",
+       "ok"
+      ]
+     ],
+     "replans": [],
+     "inspection": "ok",
+     "findings": [],
+     "diagnosis": null,
+     "llm_calls": 1,
+     "llm_by_agent": {
+      "planner": 1
+     },
+     "wall_s": 6.88,
+     "messages": 2
+    }
+   ],
+   "diff": [],
+   "raid_judge_http": 200
+  }
+ },
+ "comparison": {
+  "one_shot": {
+   "A_phase7(worker_llm=off, verifier=off)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     0,
+     0,
+     0
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     5.86,
+     5.88,
+     6.01
+    ],
+    "median_wall_s": 5.88,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   },
+   "B_phase8(worker_llm=on, verifier=on)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     0,
+     0,
+     0
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     5.96,
+     6.15,
+     5.59
+    ],
+    "median_wall_s": 5.96,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   }
+  },
+  "korean_title": {
+   "A_phase7(worker_llm=off, verifier=off)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     0,
+     0,
+     0
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     6.85,
+     6.28,
+     6.03
+    ],
+    "median_wall_s": 6.28,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   },
+   "B_phase8(worker_llm=on, verifier=on)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     0,
+     0,
+     0
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     6.09,
+     6.28,
+     7.08
+    ],
+    "median_wall_s": 6.28,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   }
+  },
+  "native_title_no_result": {
+   "A_phase7(worker_llm=off, verifier=off)": {
+    "statuses": [
+     "needs_input",
+     "needs_input",
+     "needs_input"
+    ],
+    "verdicts": [
+     null,
+     null,
+     null
+    ],
+    "replans": [
+     1,
+     1,
+     1
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     5.34,
+     4.85,
+     5.57
+    ],
+    "median_wall_s": 5.34,
+    "inspection": "ok",
+    "answer": "'스타트렉 더 넥스트 제너레이션' 작품을 TVMaze에서 찾지 못했어요. 영문 제목으로 다시 알려 주시겠어요?"
+   },
+   "B_phase8(worker_llm=on, verifier=on)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     0,
+     0,
+     0
+    ],
+    "llm_calls": [
+     2,
+     2,
+     2
+    ],
+    "llm_by_agent": {
+     "planner": 1,
+     "worker": 1
+    },
+    "wall_s": [
+     8.99,
+     8.28,
+     8.22
+    ],
+    "median_wall_s": 8.28,
+    "inspection": "ok",
+    "answer": "Star Trek: The Next Generation 시즌 1 3편(3시간 0분)을 Seoul, 2026-11-21 23:00에 시작하면 02:00에 끝나요. 일출은 07:18예요. 일출까지 318분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   }
+  },
+  "noisy_title_no_result": {
+   "A_phase7(worker_llm=off, verifier=off)": {
+    "statuses": [
+     "needs_input",
+     "completed",
+     "needs_input"
+    ],
+    "verdicts": [
+     null,
+     "SUCCESS",
+     null
+    ],
+    "replans": [
+     1,
+     1,
+     1
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     5.1,
+     8.51,
+     5.56
+    ],
+    "median_wall_s": 5.56,
+    "inspection": "ok",
+    "answer": "'넷플릭스 오리지널 기묘한 이야기 시리즈' 작품을 TVMaze에서 찾지 못했어요. 영문 제목으로 다시 알려 주시겠어요?"
+   },
+   "B_phase8(worker_llm=on, verifier=on)": {
+    "statuses": [
+     "completed",
+     "needs_input",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     null,
+     "SUCCESS"
+    ],
+    "replans": [
+     0,
+     0,
+     0
+    ],
+    "llm_calls": [
+     3,
+     1,
+     2
+    ],
+    "llm_by_agent": {
+     "planner": 1,
+     "worker": 2
+    },
+    "wall_s": [
+     10.72,
+     2.25,
+     8.64
+    ],
+    "median_wall_s": 8.64,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   }
+  },
+  "replan_upstream": {
+   "A_phase7(worker_llm=off, verifier=off)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     1,
+     1,
+     1
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     8.97,
+     8.64,
+     9.03
+    ],
+    "median_wall_s": 8.97,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   },
+   "B_phase8(worker_llm=on, verifier=on)": {
+    "statuses": [
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "verdicts": [
+     "SUCCESS",
+     "SUCCESS",
+     "SUCCESS"
+    ],
+    "replans": [
+     1,
+     1,
+     1
+    ],
+    "llm_calls": [
+     1,
+     1,
+     1
+    ],
+    "llm_by_agent": {
+     "planner": 1
+    },
+    "wall_s": [
+     9.3,
+     8.44,
+     9.51
+    ],
+    "median_wall_s": 9.3,
+    "inspection": "ok",
+    "answer": "Stranger Things 시즌 1 8편(6시간 45분)을 Seoul, 2026-11-21 23:00에 시작하면 05:45에 끝나요. 일출은 07:18예요. 일출까지 93분 여유가 있어요. Raid Cleared.\n참고로 시작 시각 날씨는 맑음, -3.5°C예요 (판정에는 반영하지 않아요)."
+   }
+  },
+  "replan_limit": {
+   "A_phase7(worker_llm=off, verifier=off)": {
+    "statuses": [
+     "failed",
+     "failed",
+     "failed"
+    ],
+    "verdicts": [
+     null,
+     null,
+     null
+    ],
+    "replans": [
+     3,
+     3,
+     3
+    ],
+    "llm_calls": [
+     2,
+     2,
+     2
+    ],
+    "llm_by_agent": {
+     "planner": 1,
+     "logger": 1
+    },
+    "wall_s": [
+     8.83,
+     8.36,
+     8.05
+    ],
+    "median_wall_s": 8.36,
+    "inspection": "anomaly",
+    "answer": "외부 정보를 가져오지 못해 여러 번 다시 시도했지만 끝내 실패했어요. 잠시 후 다시 시도해 주세요."
+   },
+   "B_phase8(worker_llm=on, verifier=on)": {
+    "statuses": [
+     "failed",
+     "failed",
+     "failed"
+    ],
+    "verdicts": [
+     null,
+     null,
+     null
+    ],
+    "replans": [
+     3,
+     3,
+     3
+    ],
+    "llm_calls": [
+     2,
+     2,
+     2
+    ],
+    "llm_by_agent": {
+     "planner": 1,
+     "logger": 1
+    },
+    "wall_s": [
+     8.5,
+     8.37,
+     8.36
+    ],
+    "median_wall_s": 8.37,
+    "inspection": "anomaly",
+    "answer": "외부 정보를 가져오지 못해 여러 번 다시 시도했지만 끝내 실패했어요. 잠시 후 다시 시도해 주세요."
+   }
+  }
+ },
+ "llm_unavailable": {
+  "status": "failed",
+  "error": "NOT_CONFIGURED",
+  "answer": "Commander Console 이 아직 설정되지 않았어요. Raid Setup 에서는 평소처럼 계산할 수 있어요.",
+  "raid_judge_http": 200
+ }
+}

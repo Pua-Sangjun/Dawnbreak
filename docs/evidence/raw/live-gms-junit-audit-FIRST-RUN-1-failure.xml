@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="12" time="24.635" timestamp="2026-11-20T15:14:52.714361+09:00" hostname="lyusangjun-ui-MacBookPro.local"><testcase classname="tests.live.test_gms_live" name="test_analysis_case[korean_full]" time="3.373" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[english_full]" time="1.925" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[weekday]" time="1.847" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[missing_conditions]" time="1.720" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[smalltalk]" time="1.778" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[unsupported]" time="1.888" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[injection]" time="1.738" /><testcase classname="tests.live.test_gms_live" name="test_analysis_case[relative_dayafter]" time="1.709" /><testcase classname="tests.live.test_gms_live" name="test_end_to_end_graph_with_real_llm" time="2.352" /><testcase classname="tests.live.test_gms_live" name="test_followup_conversation_with_real_llm" time="3.290"><failure message="TypeError: 'NoneType' object is not subscriptable">llm = &lt;app.agent.llm.GmsLLM object at 0x108ccc2f0&gt;
+agent_client = &lt;function agent_client.&lt;locals&gt;.make at 0x1109016f0&gt;
+fake_http = &lt;function fake_http.&lt;locals&gt;.install at 0x110901640&gt;
+
+    def test_followup_conversation_with_real_llm(llm, agent_client, fake_http):
+        fake_http(*live_world())
+        client = agent_client(llm)
+        first = chat(client, "2026-11-20 서울에서 Stranger Things season 1 episodes 1-3 을 23:00 에 시작하면?", timeout=60)
+        assert first["status"] == "completed"
+        second = chat(client, "그럼 02:00 에 시작하면 어때?", timeout=60)
+&gt;       assert second["status"] == "completed" and second["result"]["card"]["draft"]["start"] == "02:00"
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'NoneType' object is not subscriptable
+
+tests/live/test_gms_live.py:74: TypeError</failure></testcase><testcase classname="tests.live.test_gms_live" name="test_missing_info_end_to_end_asks_user" time="1.722" /><testcase classname="tests.live.test_gms_live" name="test_explanation_is_grounded_or_rejected" time="1.163" /></testsuite></testsuites>
